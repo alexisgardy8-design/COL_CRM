@@ -5,3 +5,4 @@ __pycache__/
 claude.md
 FRONTSKILL.md
 SECURITYSKILL.md
+.env
